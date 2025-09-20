@@ -6,7 +6,6 @@ It helps users create stronger, safer passwords by combining rule-based analysis
 This project addresses real-world cybersecurity challenges where weak or reused passwords are the leading cause of data breaches.
 
 🚀 Key Features
-
 Rule-Based Scoring → Evaluates length, character variety, and repetition.
 Breach Detection → Compares passwords against common/breached password lists.
 Entropy & Crack-Time Estimation → Provides insights into password resilience against brute force.
