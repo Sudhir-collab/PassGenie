@@ -1,7 +1,7 @@
-📄 Project Documentation – PassGuardian
+📄 Project Documentation – PassGenie
 📌 Project Overview
 
-PassGuardian is a Python-based password security tool designed to evaluate and improve password strength.
+PassGenie is a Python-based password security tool designed to evaluate and improve password strength.
 It helps users create stronger, safer passwords by combining rule-based analysis, breach detection, entropy calculation, and a secure password generator.
 This project addresses real-world cybersecurity challenges where weak or reused passwords are the leading cause of data breaches.
 
@@ -13,7 +13,7 @@ Secure Password Generator → Creates strong alternatives from a user’s base w
 Actionable Suggestions → Guides users to improve weak or moderate passwords.
 
 📂 Project Structure
-PassGuardian/
+PassGenie/
 │── password_strength_main.py   # Main CLI program
 │── breach_check.py             # Breach lookup logic
 │── entropy_check.py            # Entropy & crack-time calculations
@@ -72,8 +72,8 @@ Evaluation: ✅ Strong
 
 ⚡ Installation
 Clone the repository:
-git clone https://github.com/nk55aur/PassGuardian.git
-cd PassGuardian
+git clone https://github.com/Sudhir-collab/PassGenie.git
+cd PassGenie
 
 Install dependencies:
 pip install -r requirements.txt

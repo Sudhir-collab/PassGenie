@@ -1,4 +1,4 @@
-PassGuardian 🔐
+PassGenie 🔐
 A Python-based Password Strength Checker and Generator that evaluates passwords for security, checks against breach datasets, calculates entropy & crack-time, and generates stronger alternatives.
 
 🚀 Features
@@ -10,7 +10,7 @@ A Python-based Password Strength Checker and Generator that evaluates passwords 
 ✅ Actionable feedback with improvement tips
 
 📂 Project Structure
-PassGuardian/
+PassGenie/
 │── password_strength_main.py   # Main CLI program
 │── breach_check.py             # Breach lookup logic
 │── entropy_check.py            # Entropy & crack-time
@@ -25,8 +25,8 @@ PassGuardian/
 
 Clone this repository and install dependencies:
 bash:
-git clone https://github.com/nk55aur/PassGuardian.git
-cd PassGuardian
+git clone https://github.com/Sudhir-collab/PassGenie.git
+cd PassGenie
 pip install -r requirements.txt
  
 🛠️ Usage
